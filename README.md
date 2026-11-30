@@ -1,14 +1,17 @@
 <div align="center">
-  <a href="https://doi.org/10.1016/j.ssci.2026.107371" target="_blank"> <img width="50%" src="assets/logo_black.png" alt="MicroVision"></a>
+  <a href="https://doi.org/10.1016/j.ssci.2026.107371" target="_blank"> <img width="50%" src="assets/logo.png" alt="MicroVision"></a>
 </div>
 
 <hr>
+<br>
 <div align="center">
     <a href="https://doi.org/10.1016/j.ssci.2026.107371"><img src="https://img.shields.io/badge/DOI-10.1016%2Fj.ssci.2026.107371-blue?logo=doi" alt="arXiv:MY-INDEX"></a>
+  <a href="https://huggingface.co/microlab-chalmers/models"><img src="https://img.shields.io/badge/HF-Hugging%20Face%20Models-blue?logo=huggingface" alt="HuggingFaceModels"></a>
     <a href="https://snd.se/en/catalogue/dataset/2025-74"><img src="https://img.shields.io/badge/SND-2025--74-blue.svg?logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDIyLjAuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAxMDAuOSA4Ni4zIiBzdHlsZT0iZW5hYmxlLWJhY2tncm91bmQ6bmV3IDAgMCAxMDAuOSA4Ni4zOyIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+CjxzdHlsZSB0eXBlPSJ0ZXh0L2NzcyI+Cgkuc3Qye2ZpbGw6IzY0OUREMjt9Cgkuc3Qze2ZpbGw6I0U0NDYyQzt9Cgkuc3Q0e2ZpbGw6IzFGMzk2Mzt9Cjwvc3R5bGU+CjxnPgoJPHBhdGggY2xhc3M9InN0MiIgZD0iTTM5LjYsMTIuMmw0LjIsOC45YzYuOS0zLjMsMTUuMi0zLjMsMjIuNCwwLjdjMTEuOSw2LjUsMTYuMywyMS41LDkuOCwzMy41QzY5LjUsNjcuMiw1NC41LDcxLjYsNDIuNSw2NQoJCUMzNS41LDYxLjEsMzEsNTQuNCwzMCw0N2wtOS43LDEuNGMxLjUsMTAuMyw3LjcsMTkuOCwxNy42LDI1LjJjMTYuNyw5LjEsMzcuNiwzLDQ2LjgtMTMuN2M5LjEtMTYuNywzLTM3LjctMTMuNy00Ni44CgkJQzYwLjksNy42LDQ5LjMsNy43LDM5LjYsMTIuMnoiLz4KCTxwYXRoIGNsYXNzPSJzdDMiIGQ9Ik00NC4yLDM4LjRsLTI5LjYsNC4zYy0wLjItMS40LTAuMy0yLjgtMC4zLTQuM2MwLTExLjksNi45LTIyLjEsMTctMjdMNDQuMiwzOC40eiIvPgoJPHBhdGggY2xhc3M9InN0NCIgZD0iTTU0LjUsNDMuNWwtNS43LTEyLjFjMy43LTEuNyw4LjEtMS43LDExLjksMC40YzYuNCwzLjUsOC43LDExLjUsNS4yLDE3LjlTNTQuNCw1OC40LDQ4LDU0LjkKCQljLTMuNy0yLTYtNS45LTYuNi05LjgiLz4KPC9nPgo8L3N2Zz4K" alt="SND Dataset"></a>
     <!-- <a href="https://colab.research.google.com/test.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a> -->
     <a href="https://arxiv.org/abs/2603.18192"><img src="https://img.shields.io/badge/arXiv-2603.18192-b31b1b.svg?logo=arxiv" alt="arXiv:2603.18192"></a>
 </div>
+<br>
 
 # MicroVision: An Open Dataset and Benchmark Models for Detecting Vulnerable Road Users and Micromobility Vehicles
 
@@ -26,13 +29,18 @@ The MicroVision dataset is provided in three files, which can be downloaded at S
 - `labels.zip`: Contains all labels in YOLO format (object box coordinates and classes)
 - `meta.csv`: Contains meta data e.g. needed to reproduce the splits used for our benchmark model
 
-Additionally, we provide weights for some common state-of-the-art object-detection architectures:
+Note: If the dataset is not accessible through SND please contact the [Chalmers Data office](mailto:dataoffice@chalmers.se).
+
+## Models
+
+We provide weights for some common state-of-the-art object-detection architectures:
+
+Models are available on Hugging face: [https://huggingface.co/microlab-chalmers/models](https://huggingface.co/microlab-chalmers/models).
 
 - `microvision_yolo11.pt`: Weights file for the YOLO11-X model
 - `microvision_fasterrcnn.pth`: Weights file for the Detectron2 Faster R-CNN models
 - `microvision_rfdetr.pth`: Weights file for the RF-DETR large model (resolution 1232 px)
 
-Note: If the dataset is not accessible through SND please contact the [Chalmers Data office](mailto:dataoffice@chalmers.se).
 
 ## Toolkit
 
@@ -175,14 +183,16 @@ The dataset and models from this project are licensed under the [CC BY-SA 4.0](h
 If you use the dataset or the models in your research, please cite the following paper:
 
 ```bibtex
-@misc{microvision2026,
-      title={MicroVision: An Open Dataset and Benchmark Models for Detecting Vulnerable Road Users and Micromobility Vehicles}, 
-      author={Alexander Rasch and Rahul Rajendra Pai},
-      year={2026},
-      eprint={2603.18192},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2603.18192}, 
+@article{microvision2027,
+  title = {MicroVision: An open dataset and benchmark models for detecting vulnerable road users and micromobility vehicles},
+  journal = {Safety Science},
+  volume = {205},
+  pages = {107371},
+  year = {2027},
+  issn = {0925-7535},
+  doi = {https://doi.org/10.1016/j.ssci.2026.107371},
+  url = {https://www.sciencedirect.com/science/article/pii/S0925753526002626},
+  author = {Alexander Rasch and Rahul Rajendra Pai}
 }
 ```
 
